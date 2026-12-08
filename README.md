@@ -31,8 +31,6 @@ A collaborative team project where I contributed to frontend development and bac
 ### NyumbaLink
 A collaborative group project focused on housing opportunities.
 
-## Contact me
-
 ## Contact Me
 
 I'd love to connect, collaborate and discuss exciting opportunities!
