@@ -31,7 +31,20 @@ A collaborative team project where I contributed to frontend development and bac
 ### NyumbaLink
 A collaborative group project focused on housing opportunities.
 
-## Contact
+## Contact me
+
+## Contact Me
+
+I'd love to connect, collaborate and discuss exciting opportunities!
+
+📧 **Email:** [ondarajosphine@gmail.com](mailto:ondarajosphine@gmail.com)
+
+📞 **Phone:** [0758067373](tel:+254758067373)
+
+💻 **GitHub:** [JosphineMoraa](https://github.com/JosphineMoraa)
+
+🌐 **Portfolio:** [Visit My Website](https://josphinemoraa.github.io/my-portofolio/)
+
 
 GitHub: https://github.com/JosphineMoraa
 
